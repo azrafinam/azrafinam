@@ -14,8 +14,7 @@ and reactors, with a focus on material activation and shielding.
 ### Radiation transport and reactor physics
 
 - [fluka-learning](https://github.com/azrafinam/fluka-learning): installation, geometry, materials, scoring, and statistics.
-- [fusion-fission-hybrid-fds-sfb](https://github.com/azrafinam/fusion-fission-hybrid-fds-sfb): FDS-SFB concept reports and an interactive demonstration model.
-- [geant4-simulations](https://github.com/azrafinam/geant4-simulations): cyclotron-vault and iron shielding models, plus a modified example B1.
+- [side-projects](https://github.com/azrafinam/side-projects): FDS-SFB fusion-fission hybrid concept, Geant4 shielding models, and a Geiger-Muller counter design.
 
 ### Chip design
 
